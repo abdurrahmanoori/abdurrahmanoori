@@ -59,5 +59,5 @@ I enjoy building scalable, maintainable, and high-performance applications while
 
 ## 📫 Connect With Me
 
-* LinkedIn: Your LinkedIn URL
-* Email: Your Email
+* [LinkedIn: Your LinkedIn URL](https://www.linkedin.com/in/aburrahman-noori)
+* abdurrahmannoori10@gmail.com
