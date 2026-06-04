@@ -29,11 +29,13 @@ I enjoy building scalable, maintainable, and high-performance applications while
 
 * Oracle Database
 * PL/SQL
+* PostgreSQL
 * SQL Server
 
 **Frontend**
 
 * React
+* Angular
 * Vue.js
 * JavaScript
 * TypeScript
