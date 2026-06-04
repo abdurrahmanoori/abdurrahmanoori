@@ -1,16 +1,61 @@
-## Hi there 👋
+# Hi, I'm Abdurrahman 👋
 
-<!--
-**abdurrahmanoori/abdurrahmanoori** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer specializing in C#, .NET, ASP.NET Core, Oracle Database, and modern backend development.
 
-Here are some ideas to get you started:
+I enjoy building scalable, maintainable, and high-performance applications while applying software engineering principles and architectural patterns to solve real-world business problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+* 💻 Building enterprise applications with C# and .NET
+* 🔄 Modernizing legacy systems and business applications
+* 🏗️ Interested in Software Architecture, DDD, CQRS, and Clean Architecture
+* 🌐 Developing REST APIs and distributed systems
+* 🐳 Exploring Docker, DevOps, Cloud Technologies, and Microservices
+* 🤖 Learning AI technologies and intelligent automation
+* 📚 Continuously improving my understanding of System Design and scalable software
+
+## 🛠️ Tech Stack
+
+**Backend**
+
+* C#
+* .NET / ASP.NET Core
+* Entity Framework Core
+* REST APIs
+* MediatR
+* FluentValidation
+
+**Database**
+
+* Oracle Database
+* PL/SQL
+* SQL Server
+
+**Frontend**
+
+* React
+* Vue.js
+* JavaScript
+* TypeScript
+
+**Architecture & DevOps**
+
+* Clean Architecture
+* Domain-Driven Design (DDD)
+* CQRS
+* Docker
+* Git & CI/CD
+
+## 🎯 Current Focus
+
+* Software Architecture
+* Distributed Systems
+* System Design
+* Cloud-Native Development
+* AI-Powered Applications
+* Enterprise Modernization
+
+## 📫 Connect With Me
+
+* LinkedIn: Your LinkedIn URL
+* Email: Your Email
